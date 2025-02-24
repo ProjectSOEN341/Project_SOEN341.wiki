@@ -1,4 +1,4 @@
-# Second Meeting
+## Second Meeting
 
 Calculated the points for each epic story and issues/sub-issues
 Discussed our current progression
