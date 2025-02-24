@@ -1,4 +1,4 @@
-# Planning Sprint 2 Meeting Recap
+## Planning Sprint 2 Meeting Recap
 
 **Target:** DMs and Group Chats (Admin role potentially already standing by)
 
