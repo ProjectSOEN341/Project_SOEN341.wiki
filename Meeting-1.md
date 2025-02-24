@@ -14,4 +14,5 @@
 * Create sub issues for what you do, assign yourself, assign reviewers, etc
 
 Date : 07/02, duration
+
 Full attendance
