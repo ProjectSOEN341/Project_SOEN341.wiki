@@ -12,3 +12,6 @@
 * Create issues with the proper tags/labels
 * Create branches with correct naming (type-title-#number)
 * Create sub issues for what you do, assign yourself, assign reviewers, etc
+
+Date : 07/02, duration
+Full attendance
