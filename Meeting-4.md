@@ -5,9 +5,8 @@ Reviewed the current progress and verified the fulfillment of Sprint 2 requireme
 * Login + Authentication + DMs : DONE
 * Join channels, chat in channels: DONE
 
-Sprint 2 has officially ended and it is completed. 
+Sprint 2 has officially ended and it is completed. Planning for Sprint 3 was done:
 
-* Planning for Sprint 3 was done
 * Admin role rights TODO
 * Documentation TODO
 * Testing TODO
