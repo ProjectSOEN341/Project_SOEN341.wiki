@@ -8,4 +8,6 @@
 
 [Meeting 4](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-4)
 
-[Meeting 5]()
+[Meeting 5](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-5)
+
+[Meeting 6]()
