@@ -1,0 +1,3 @@
+# Meetings Information
+
+Every meeting has been documented on it's own page. You can view them under the MEETING MINUTES category in the sidebar. Each meeting contains a brief summary of what was discussed in said meeting. The tasks to be done for before the next meeting and planning for the next sprints. Additionally, the date and attendance have also been taken into account as to show our team's full participation.
