@@ -8,6 +8,11 @@
   <summary><a href="MEETING-MINUTES">MEETING MINUTES</a></summary>
   <ul>
     <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-1">MEETING 1</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-2">MEETING 2</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-3">MEETING 3</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-4">MEETING 4</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-5">MEETING 5</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-6">MEETING 6</a></li>
   </ul>
 </details>
 
