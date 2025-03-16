@@ -17,5 +17,5 @@
 </details>
 
 <details>
-  <summary><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/User-Interface-UI">USER INTERFACEUI</a></summary>
+  <summary><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/User-Interface-UI">USER INTERFACE UI</a></summary>
 </details>
