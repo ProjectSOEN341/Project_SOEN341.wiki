@@ -1,11 +1,17 @@
-# Pages
+# Pages <sup>3</sup>
 
 - [Home](Home)
-- **MEETINGS**
-  - [Meeting 1](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-1)
-  - [Meeting 2](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-2)
-  - [Meeting 3](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-3)
-  - [Meeting 4](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-4)
-  - [Meeting 5](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-5)
-  - [Meeting 6]()
-- [UI](UI)
+
+<details>
+  <summary><a href="MEETING-MINUTES">MEETING MINUTES</a></summary>
+  <ul>
+    <li><a href="MEETING-MINUTES">MEETING MINUTES</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary><a href="UI">UI</a></summary>
+  <ul>
+    <li><a href="UI">UI</a></li>
+  </ul>
+</details>
