@@ -1,6 +1,8 @@
-# Weekly Meetings
+# TEAM UK-X-2's Home Page
 
-![image](https://github.com/user-attachments/assets/74e27ec1-f1e3-4d01-8c9b-32c66eb3cd26)
+Welcome to our team's home page. You will find here all of the additional information about this project our team has documented. Use the sidebar to find what you need.
 
-This wiki stores brief descriptions of the team's weakly meetings. Use the links on the side to view each meeting.
+
+
+
 
