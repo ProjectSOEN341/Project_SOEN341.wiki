@@ -7,3 +7,5 @@ Here is the architecture diagram:
 
 
 
+
+![Architecture1](https://github.com/user-attachments/assets/e53b2a04-fc45-4fe5-942e-2457c1a607c5)
