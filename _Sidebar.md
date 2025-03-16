@@ -1,11 +1,45 @@
-# Pages
+# Pages <sup>7</sup>
 
-- [Home](Home)
-- **MEETINGS**
-  - [Meeting 1](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-1)
-  - [Meeting 2](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-2)
-  - [Meeting 3](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-3)
-  - [Meeting 4](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-4)
-  - [Meeting 5](https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-5)
-  - [Meeting 6]()
-- [UI](UI)
+[Home](Home)
+
+<details>
+  <summary>Database</summary>
+  <ul>
+    <li><a href="Database">Database</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Flowchart</summary>
+  <ul>
+    <li><a href="Flowchart">Flowchart</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>Matching two Bit Strings</summary>
+  <ul>
+    <li><a href="Matching-two-Bit-Strings">Matching two Bit Strings</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>MEETING MINUTES</summary>
+  <ul>
+    <li><a href="MEETING-MINUTES">MEETING MINUTES</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>New installation</summary>
+  <ul>
+    <li><a href="New-installation">New installation</a></li>
+  </ul>
+</details>
+
+<details>
+  <summary>UI</summary>
+  <ul>
+    <li><a href="UI">UI</a></li>
+  </ul>
+</details>
