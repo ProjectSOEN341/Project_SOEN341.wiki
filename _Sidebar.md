@@ -3,6 +3,7 @@
 <details>
   <summary><a href="HOME">HOME</a></summary>
 </details>
+
 <details>
   <summary><a href="MEETING-MINUTES">MEETING MINUTES</a></summary>
   <ul>
