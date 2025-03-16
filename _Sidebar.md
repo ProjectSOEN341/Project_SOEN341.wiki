@@ -1,7 +1,8 @@
 # Pages <sup>3</sup>
 
-- [HOME](Home)
-
+<details>
+  <summary><a href="HOME">MEETING MINUTES</a></summary>
+</details>
 <details>
   <summary><a href="MEETING-MINUTES">MEETING MINUTES</a></summary>
   <ul>
