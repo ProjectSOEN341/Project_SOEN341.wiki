@@ -18,7 +18,4 @@
 
 <details>
   <summary><a href="UI">UI</a></summary>
-  <ul>
-    <li><a href="UI">UI</a></li>
-  </ul>
 </details>
