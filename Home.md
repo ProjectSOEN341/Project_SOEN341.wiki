@@ -8,4 +8,4 @@ Here is the architecture diagram:
 
 
 
-![Architecture1](https://github.com/user-attachments/assets/e53b2a04-fc45-4fe5-942e-2457c1a607c5)
+![Architecture1](https://github.com/user-attachments/assets/1be639eb-3d2d-4a35-a610-e45f808d1f02)
