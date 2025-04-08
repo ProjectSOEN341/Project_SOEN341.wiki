@@ -7,4 +7,6 @@
 
 For next meeting: Advance the project report, finish the quality of code part.
 
+Date: 28/03/2025
+
 Full attendance
