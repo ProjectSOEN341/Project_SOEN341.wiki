@@ -13,6 +13,9 @@
     <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-4">MEETING 4</a></li>
     <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-5">MEETING 5</a></li>
     <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-6">MEETING 6</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-7">MEETING 7</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-8">MEETING 8</a></li>
+    <li><a href="https://github.com/ProjectSOEN341/Project_SOEN341/wiki/Meeting-7">MEETING 9</a></li>
   </ul>
 </details>
 
