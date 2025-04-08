@@ -5,4 +5,6 @@
 
 For next meeting: advance the quality of code changes and more and choose an analysis tool for the frontend.
 
+Date: 14/03/2025
+
 Full Attendance
